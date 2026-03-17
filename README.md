@@ -1,4 +1,4 @@
-### Hi there 👋
+### Hi there
 
 i am artist and i draw and make videos sometimes and cool
 i have good site https://spimbestof.blogspot.com
