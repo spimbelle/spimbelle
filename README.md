@@ -1,9 +1,9 @@
-### Hi there
+### hiiii!!
 
-i am artist and i draw and make videos sometimes and cool
-i have good site https://spimbestof.blogspot.com
-and in that site is my main blog
-these are programs i use
+im a digital artist and very very junior game dev
+here are my drawings!
+https://spimbiliblogspot.com
+
 ![image](https://github.com/ognjen28a/ognjen28a/assets/115038993/d277519c-54c7-46ba-b92b-b170880a06a9)
 ![image](https://github.com/ognjen28a/ognjen28a/assets/115038993/138814df-99fd-4def-b87a-ce9dea6577e4)
 ![image](https://github.com/ognjen28a/ognjen28a/assets/115038993/2138e208-a1c9-4d1e-95f4-f3fe94d7604b)
